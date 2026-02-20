@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced Kanban Board</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Kanban Board</h1>
+  <button onclick="addColumn()">+ Column</button>
+  <button onclick="openAnalytics()">Analytics</button>
+</header>
+
+<section id="board"></section>
+
+<!-- Task Modal -->
+<div id="taskModal" class="modal hidden">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <input id="taskTitleInput" placeholder="Task Title"/>
+    <textarea id="taskDescInput" placeholder="Description"></textarea>
+    <input id="assigneeInput" placeholder="Assignee"/>
+    <textarea id="commentInput" placeholder="Add comment"></textarea>
+    <button onclick="saveTaskDetails()">Save</button>
+  </div>
+</div>
+
+<!-- Analytics Modal -->
+<div id="analyticsModal" class="modal hidden">
+  <div class="modal-content">
+    <span onclick="closeAnalytics()" class="close">&times;</span>
+    <h2>Workflow Analytics</h2>
+    <p id="leadTime"></p>
+    <p id="cycleTime"></p>
+    <canvas id="cfdChart" width="500" height="300"></canvas>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

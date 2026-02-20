@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #1e293b;
+  color: white;
+}
+
+#board {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  overflow-x: auto;
+}
+
+.column {
+  background: #e2e8f0;
+  min-width: 280px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wip-warning {
+  color: red;
+  font-size: 12px;
+}
+
+.task {
+  background: white;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+.task:hover {
+  background: #f1f5f9;
+}
+
+.add-task-btn {
+  margin-top: auto;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #board {
+    flex-direction: column;
+  }
+}
